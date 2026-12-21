@@ -17,6 +17,60 @@
 
 ![Git의 세 영역과 파일 상태](./images/git_three_areas.png)
 
+### 🎮 직접 눌러 보며 이해하기
+
+[![Git 놀이터](https://raw.githubusercontent.com/ketchup0211/git-playground/main/preview.png)](https://ketchup0211.github.io/git-playground/)
+
+👉 **[Git 놀이터 열기](https://ketchup0211.github.io/git-playground/)** · [코드](https://github.com/ketchup0211/git-playground)
+add·commit·push·pull, 브랜치 만들기·전환·병합, 충돌 해결까지 버튼으로 눌러 보며
+커밋 그래프와 파일이 옮겨 가는 모습을 직접 볼 수 있습니다.
+
+```mermaid
+flowchart LR
+  W["작업 폴더<br/>Working Directory"] -- "git add" --> S["스테이징 영역<br/>Staging Area"]
+  S -- "git commit" --> L["로컬 저장소<br/>.git"]
+  L -- "git push" --> R[("원격 저장소<br/>GitHub")]
+  R -- "git pull / clone" --> L
+  S -. "git restore --staged" .-> W
+```
+
+**pull로 합쳐지는 과정**
+
+```mermaid
+%%{init: {'gitGraph': {'rotateCommitLabel': false, 'mainBranchName': 'main(내 컴퓨터)'}} }%%
+gitGraph
+  commit id: "A"
+  commit id: "B"
+  branch GitHub
+  checkout GitHub
+  commit id: "C"
+  checkout "main(내 컴퓨터)"
+  commit id: "D"
+  merge GitHub id: "E"
+```
+
+- A·B: 내 컴퓨터와 GitHub에 함께 있는 커밋
+- C: GitHub 웹에서 고친 커밋 / D: 그사이 내 컴퓨터에서 만든 커밋
+- E: `git pull`로 둘을 합친 커밋(merge). 이후 push 하면 GitHub도 같아집니다.
+
+**스스로 확인해 보기** (누르면 답이 열립니다)
+
+<details><summary>Q1. git add 후 git diff를 쳤는데 아무것도 안 나와요. 왜일까요?</summary>
+변경이 이미 스테이징 영역으로 옮겨졌기 때문입니다. <code>git diff --staged</code>로 확인합니다.
+</details>
+<details><summary>Q2. 파일을 고치고 바로 push 하면 GitHub에 올라갈까요?</summary>
+올라가지 않습니다. push로 주고받는 단위는 파일이 아니라 커밋이라, 먼저 add → commit 해야 합니다.
+</details>
+<details><summary>Q3. push가 rejected 됐어요. 어떻게 해야 할까요?</summary>
+GitHub에 내가 아직 받지 않은 커밋이 있다는 뜻입니다. <code>git pull</code>로 먼저 받은 뒤 다시 push 합니다.
+</details>
+<details><summary>Q4. .gitignore에 적었는데 파일이 계속 추적돼요.</summary>
+이미 커밋한 파일이기 때문입니다. <code>git rm --cached 파일</code>로 추적에서 빼야 하고, 과거 커밋에는 남아 있습니다.
+</details>
+<details><summary>Q5. 이미 push한 커밋을 되돌리려면 reset과 revert 중 무엇을 쓸까요?</summary>
+revert입니다. reset은 기록을 지워서 팀원의 기록과 어긋나고, revert는 취소하는 커밋을 새로 더합니다.
+</details>
+
 ## 2. 핵심 개념
 
 | 개념 | 뜻 |
