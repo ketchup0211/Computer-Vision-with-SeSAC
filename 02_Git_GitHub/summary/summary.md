@@ -19,39 +19,16 @@
 
 ### 🎮 직접 눌러 보며 이해하기
 
-[![Git 놀이터](https://raw.githubusercontent.com/ketchup0211/git-playground/main/preview.png)](https://ketchup0211.github.io/git-playground/)
+<p align="center">
+  <a href="https://ketchup0211.github.io/git-playground/">
+    <img src="https://raw.githubusercontent.com/ketchup0211/git-playground/main/preview.png" alt="Git 놀이터" width="600" />
+  </a>
+</p>
 
-👉 **[Git 놀이터 열기](https://ketchup0211.github.io/git-playground/)** · [코드](https://github.com/ketchup0211/git-playground)
+
+👉 **[Git 놀이터 열기](https://ketchup0211.github.io/git-playground/)** · [코드](https://github.com/ketchup0211/git-playground)<br/>
 add·commit·push·pull, 브랜치 만들기·전환·병합, 충돌 해결까지 버튼으로 눌러 보며
 커밋 그래프와 파일이 옮겨 가는 모습을 직접 볼 수 있습니다.
-
-```mermaid
-flowchart LR
-  W["작업 폴더<br/>Working Directory"] -- "git add" --> S["스테이징 영역<br/>Staging Area"]
-  S -- "git commit" --> L["로컬 저장소<br/>.git"]
-  L -- "git push" --> R[("원격 저장소<br/>GitHub")]
-  R -- "git pull / clone" --> L
-  S -. "git restore --staged" .-> W
-```
-
-**pull로 합쳐지는 과정**
-
-```mermaid
-%%{init: {'gitGraph': {'rotateCommitLabel': false, 'mainBranchName': 'main(내 컴퓨터)'}} }%%
-gitGraph
-  commit id: "A"
-  commit id: "B"
-  branch GitHub
-  checkout GitHub
-  commit id: "C"
-  checkout "main(내 컴퓨터)"
-  commit id: "D"
-  merge GitHub id: "E"
-```
-
-- A·B: 내 컴퓨터와 GitHub에 함께 있는 커밋
-- C: GitHub 웹에서 고친 커밋 / D: 그사이 내 컴퓨터에서 만든 커밋
-- E: `git pull`로 둘을 합친 커밋(merge). 이후 push 하면 GitHub도 같아집니다.
 
 **스스로 확인해 보기** (누르면 답이 열립니다)
 
