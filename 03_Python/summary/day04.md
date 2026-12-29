@@ -89,7 +89,7 @@
 
 - [Python Day 4 · Python 조건문](https://app.notion.com/p/444090237aeb812ba471ef1f910b7dd1)
 - 용어집: [언패킹 (\*, \*\*)](https://app.notion.com/p/444090237aeb81ccb576d86c863ca5bc)
-- Python Basics: [#01. 연산자](https://app.notion.com/p/43d090237aeb8132aa62c9e2a3e86c16), [#09. 조건문](https://app.notion.com/p/444090237aeb81e7b780f0373b644fb4)
+- Python Basics: [#01. 연산자](https://app.notion.com/p/43d090237aeb8132aa62c9e2a3e86c16), [#07. 조건문](https://app.notion.com/p/444090237aeb81e7b780f0373b644fb4)
 
 ---
 

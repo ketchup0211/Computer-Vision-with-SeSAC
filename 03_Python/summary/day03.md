@@ -85,7 +85,7 @@
 ## 7. 직접 정리한 내용 (Notion)
 
 - [Python Day 3 · Python 자료형 II](https://app.notion.com/p/444090237aeb811ab549ffcffd026e7b)
-- Python Basics: [#04. str, list, tuple](https://app.notion.com/p/43d090237aeb81e88775e2c6e2759b62), [#08. dict, set](https://app.notion.com/p/444090237aeb8140a5cddb0667e1ef6f)
+- Python Basics: [#04. str, list, tuple](https://app.notion.com/p/43d090237aeb81e88775e2c6e2759b62), [#06. dict, set](https://app.notion.com/p/444090237aeb8140a5cddb0667e1ef6f)
 
 ---
 
