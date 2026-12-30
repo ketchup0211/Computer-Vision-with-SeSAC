@@ -64,6 +64,7 @@
 - `**kwargs`는 딕셔너리를 넘기지 않아도 `이름=값` 인수를 모아 딕셔너리로 만들어 줍니다. 이미 딕셔너리가 있다면 `f(**d)`처럼 풀어서 넘깁니다.
 - 여러 기준으로 정렬할 때는 `key`가 튜플을 돌려주게 하고, 숫자 앞에 `-`를 붙이면 그 기준만 내림차순이 됩니다. (`key=lambda p: (-p["pain"], -p["age"], p["arrival"])`)
 - `sorted()`는 무엇을 넣어도 리스트를 돌려주고, `list.sort()`는 원본을 바꾸고 `None`을 돌려줍니다.
+- `*args`·`**kwargs`의 타입 힌트에는 묶음 전체가 아니라 값 하나의 타입을 적습니다. `*args: int`면 함수 안에서 `tuple[int, ...]`, `**kwargs: int`면 `dict[str, int]`가 됩니다. `*args: tuple[int, ...]`라고 쓰면 인자 하나하나가 튜플이어야 한다는 뜻이 됩니다. (과제를 하며 찾아봄)
 - `min()`·`max()`에 `key`를 주면 비교는 기준값으로 하고 돌려받는 것은 원래 객체입니다. 빈 목록에는 `default`를 줄 수 있습니다.
 - `max = 100`처럼 내장 함수 이름을 변수로 쓰면 LEGB 순서 때문에 `max()`를 부를 수 없게 됩니다.
 - `@`의 반환값이 꾸밈받는 함수 이름에 다시 들어갑니다. 그래서 데코레이터는 함수를 받는 매개변수가 꼭 있어야 하고, `@timer`는 괄호 없이, `@repeat(3)`처럼 설정값을 받는 팩토리는 괄호와 함께 씁니다.
@@ -84,7 +85,7 @@
 ## 7. 직접 정리한 내용 (Notion)
 
 - [Python Day 6 · Python 함수](https://app.notion.com/p/446090237aeb81a4b337c33464a68c20)
-- 용어집: [mean · median · average](https://app.notion.com/p/446090237aeb8112ad87f0245ae8d463), [**kwargs](https://app.notion.com/p/446090237aeb8120aa3dd1b0c7b2f662), [여러 기준으로 정렬하기](https://app.notion.com/p/446090237aeb81aaa350fe05d017e869), [min() · max()의 key와 default](https://app.notion.com/p/446090237aeb811a9a16d218164c8f32), [일급 객체](https://app.notion.com/p/446090237aeb81f3878cfa010fa5069e), [데코레이터](https://app.notion.com/p/446090237aeb81e0ba85ce6a1343ca14), [pass](https://app.notion.com/p/446090237aeb81feb6a9e0fe002e13af), [map() · filter()](https://app.notion.com/p/446090237aeb8160bca6fa3eff880996)
+- 용어집: [mean · median · average](https://app.notion.com/p/446090237aeb8112ad87f0245ae8d463), [**kwargs](https://app.notion.com/p/446090237aeb8120aa3dd1b0c7b2f662), [여러 기준으로 정렬하기](https://app.notion.com/p/446090237aeb81aaa350fe05d017e869), [min() · max()의 key와 default](https://app.notion.com/p/446090237aeb811a9a16d218164c8f32), [일급 객체](https://app.notion.com/p/446090237aeb81f3878cfa010fa5069e), [데코레이터](https://app.notion.com/p/446090237aeb81e0ba85ce6a1343ca14), [pass](https://app.notion.com/p/446090237aeb81feb6a9e0fe002e13af), [map() · filter()](https://app.notion.com/p/446090237aeb8160bca6fa3eff880996), [*args · **kwargs 타입 힌트](https://app.notion.com/p/446090237aeb811ba95ada1015289c94)
 
 ---
 
